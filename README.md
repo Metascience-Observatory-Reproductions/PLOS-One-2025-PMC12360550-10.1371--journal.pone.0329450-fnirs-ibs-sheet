@@ -12,6 +12,10 @@
 Wang Z., Wang C., Wen S., Yuan H., Dai S., Cai J., Jiang L., Chen X., Gao X., Xu H. "Interpersonal brain synchronization during sensorimotor synchronization in people with different aerobic fitness levels: A fNIRS-based hyperscanning study." *PLOS One* 2025; 20(8): e0329450.
 [doi:10.1371/journal.pone.0329450](https://doi.org/10.1371/journal.pone.0329450) · [Europe PMC](https://europepmc.org/article/PMC/PMC12360550).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The values are in the S1 File (`pone.0329450.s001.xlsx`), sheet "IBS", captioned "Raw and processed data files." The Data Availability statement says "All relevant data are within the manuscript and its Supporting Information files."
@@ -156,7 +160,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Funding statement). "This research was funded by Humanities and Social Science Fund of Ministry of Education of China (22YJA890028). The funders were involved in the experimental design, data analysis, and the writing and revision of the manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
